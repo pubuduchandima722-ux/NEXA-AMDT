@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="initial-scale=1, width=device-width">
+        <title>Room Service — Nexa</title>
+        <link rel="stylesheet" href="../Styles/styles.css" />
+    </head>
+    <body>
+        <div class="room-service-ordering">
+            <div class="room-service-ordering-room-service-ordering">
+                <div class="nav">
+                    <a class="hero-logo" href="landing.html">Nexa.</a>
+
+                    <!-- Normal nav links (hidden on mobile) -->
+                    <div class="hero-links">
+                        <a class="hero-link"
+                            href="landing.html#top">Home</a>
+                        <a class="hero-link"
+                            href="landing.html#quick-access">Quick
+                            Access</a>
+                        <a class="hero-link"
+                            href="landing.html#services">Services</a>
+                    </div>
+                    <div class="hero-action">
+                        <div id="signOut" class="hero-link" role="button"
+                            tabindex="0">Sign out</div>
+                    </div>
+
+                    <!-- Hamburger (only shows on mobile) -->
+                    <div class="hamburger" id="hamburgerMenu" role="button"
+                        aria-label="Open menu" tabindex="0">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+
+                <!-- Mobile dropdown menu -->
+                <div class="mobile-menu" id="mobileMenu">
+                    <a class="hero-link" href="landing.html#top">Home</a>
+                    <a class="hero-link"
+                        href="landing.html#quick-access">Quick Access</a>
+                    <a class="hero-link"
+                        href="landing.html#services">Services</a>
+                    <div id="mobileSignOut" class="hero-link" role="button"
+                        tabindex="0">Sign out</div>
+                </div>
+
+                <div class="content">
+                    <div class="content-header">
+                        <div class="content-title">Room Service</div>
+                        <div class="content-subtitle">Order food, drinks, and
+                            housekeeping services</div>
+                    </div>
+                    <div class="content-sections">
+                        <div class="content-section">
+                            <div class="content-section-title">Food and
+                                beverages </div>
+                            <span class="material-icons-outlined frame-icon-v2"
+                                aria-hidden="true">restaurant_menu</span>
+                            <div class="content-section-action">
+                                <div class="content-section-button">
+                                    <div
+                                        class="room-service-ordering-content-section-button">Order
+                                        now</div>
+                                </div>
+                                <span
+                                    class="material-icons-outlined arrow-insert-icon"
+                                    aria-hidden="true">arrow_forward</span>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <div class="content-section-title">House
+                                keeping</div>
+                            <span class="material-icons-outlined frame-icon-v2"
+                                aria-hidden="true">cleaning_services</span>
+                            <div class="content-section-action">
+                                <div class="content-section-button">
+                                    <div
+                                        class="room-service-ordering-content-section-button">Request
+                                        now</div>
+                                </div>
+                                <span
+                                    class="material-icons-outlined arrow-insert-icon"
+                                    aria-hidden="true">arrow_forward</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Menu modal (hidden by default) -->
+            <div id="menuModal" class="menu-modal" aria-hidden="true"
+                style="display:none;">
+                <div class="menu">
+                    <button id="menuClose" class="close-button">✕</button>
+                    <button id="cartButton" class="cart-button"
+                        aria-hidden="true">
+                        <span
+                            class="material-icons-outlined">room_service</span>
+                    </button>
+                    <div class="menu-header">
+                        <div class="menu-content">
+                            <div class="menu-tabs">
+                                <button class="menu-tab active"
+                                    data-tab="food">Food</button>
+                                <button class="menu-tab"
+                                    data-tab="beverages">Beverages</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-time">Breakfast ( 6.30 am -
+                                11.30 am )</div>
+                        </div>
+                        <div class="menu-item-details" id="menuList">
+                            <!-- Items will be injected here -->
+                        </div>
+                    </div>
+                    <div class="order-actions" id="orderActions">
+                        <div class="order-button disabled"
+                            id="orderButtonDisabled">
+                            <div class="order-button-text">Order now</div>
+                            <span
+                                class="material-icons-outlined order-button-arrow"
+                                aria-hidden="true">arrow_forward</span>
+                        </div>
+                        <div class="order-button" id="orderButtonActive"
+                            style="display:none;" role="button" tabindex="0">
+                            <div class="order-button-text">Order now</div>
+                            <span
+                                class="material-icons-outlined order-button-arrow"
+                                aria-hidden="true">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Confirmation popup (hidden by default) -->
+            <div id="orderConfirmationPopup" class="popup-2"
+                style="display:none;" aria-hidden="true">
+                <div class="popup-content">
+                    <span class="material-icons-outlined check-circle-icon"
+                        aria-hidden="true">check_circle</span>
+                    <div class="popup-text">Food order placed
+                        successfully!</div>
+                </div>
+            </div>
+            <!-- Housekeeping popup (hidden by default) -->
+            <div id="housekeepingPopup" class="popup-2" style="display:none;"
+                aria-hidden="true">
+                <div class="popup-content">
+                    <span class="material-icons-outlined check-circle-icon"
+                        aria-hidden="true">room_service</span>
+                    <div class="popup-text">House keeping is on the way!</div>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <div class="hero-greeting">Nexa.</div>
+                        <div class="footer-description">
+                            <div class="footer-description-text">Where Comfort
+                                Meets Class.</div>
+                            <div class="home-footer-description-text">Hotel Nexa
+                                is a modern retreat that blends comfort, style,
+                                and warm hospitality. personalized service to
+                                make every stay unforgettable.</div>
+                        </div>
+                    </div>
+                    <div class="footer-link">Nexa.lk</div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-social">
+                        <span
+                            class="material-icons-outlined icbaseline-facebook-icon"
+                            aria-hidden="true">facebook</span>
+                        <span class="material-icons-outlined primetwitter-icon"
+                            aria-hidden="true">twitter</span>
+                    </div>
+                    <div class="footer-navigation">
+                        <div class="footer-navigation-link">Home</div>
+                        <div class="hero-link">Quick Access</div>
+                        <div class="hero-greeting">Services</div>
+                    </div>
+                </div>
+                <div class="footer-child">
+                </div>
+                <div class="footer-copyright-container">
+                    <div class="solutions-description">© 2025 Nexa. All rights
+                        reserved.</div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
+
+<script src="./roomservice.js" defer></script>

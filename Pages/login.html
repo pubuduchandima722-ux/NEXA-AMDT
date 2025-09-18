@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="initial-scale=1, width=device-width">
+        <title>Nexa — Login</title>
+        <link rel="stylesheet" href="../Styles/styles.css" />
+    </head>
+    <body>
+        <div class="login-page">
+            <div class="frame-parent centered">
+                <div class="login-parent">
+                    <div class="login">Login</div>
+                    <div class="enter-your-email">Enter your Email and password
+                        that sent by Nexa.</div>
+                </div>
+                <form id="loginForm" class="frame-group" novalidate>
+                    <div class="email-parent">
+                        <label class="email" for="emailInput">Email</label>
+                        <div class="line-wrapper">
+                            <input id="emailInput" name="email" type="email"
+                                class="frame-child-input"
+                                placeholder="you@domain.com" required />
+                        </div>
+                    </div>
+                    <div class="email-parent">
+                        <label class="email"
+                            for="passwordInput">Password</label>
+                        <div class="visibility-wrapper">
+                            <input id="passwordInput" name="password"
+                                type="password" class="frame-child-input"
+                                placeholder="Enter password" required />
+                            <button id="togglePassword" type="button"
+                                class="visibility-icon"
+                                aria-label="Toggle password visibility">👁️</button>
+                        </div>
+                    </div>
+                    <div class="frame-wrapper">
+                        <button id="loginSubmit" class="login-button"
+                            type="submit"><span
+                                class="login-text">LOGIN</span></button>
+                    </div>
+                </form>
+                <div class="error-parent" id="infoLine" aria-live="polite" style="visibility:hidden;">
+                    <img class="error-icon" alt="info" />
+                    <div id="infoText" class="email">Your password was sent to your mobile phone.</div>
+                </div>
+                <div class="nexa">Nexa.</div>
+            </div>
+        </div>
+
+        <script src="./login.js" defer></script>
+    </body>
+</html>
